@@ -1,0 +1,1946 @@
+{
+  "notes": [
+    "Expanded Industry 5.0 ATS target bank built around current and candidate public Greenhouse and Lever boards.",
+    "Verified public-board entries were checked against current public job pages during the 2026-05 expansion pass.",
+    "Curated candidate entries are broad Industry 5.0 employer targets whose board tokens should be validated in collection; the collector skips unavailable boards without stopping the run.",
+    "Use priority=high entries first when running narrower ATS passes, then widen into medium-priority candidates for breadth."
+  ],
+  "role_focus_terms": {
+    "advanced_technology_roles": [
+      "robotics engineer",
+      "automation engineer",
+      "machine learning engineer",
+      "industrial data engineer",
+      "cyber-physical systems engineer",
+      "digital twin engineer",
+      "predictive maintenance engineer",
+      "controls engineer",
+      "robotics autonomy engineer",
+      "mechatronics engineer",
+      "AI implementation specialist",
+      "industrial AI engineer",
+      "computer vision engineer",
+      "field robotics engineer"
+    ],
+    "human_centric_roles": [
+      "employee experience manager",
+      "learning transformation lead",
+      "workforce innovation specialist",
+      "digital adoption specialist",
+      "human-centered design lead",
+      "change leadership consultant",
+      "digital workforce coordinator",
+      "sustainability training manager"
+    ],
+    "sustainability_roles": [
+      "sustainability consultant",
+      "esg reporting analyst",
+      "energy efficiency analyst",
+      "circular economy strategist",
+      "sustainable operations coordinator",
+      "climate resilience coordinator",
+      "sustainability compliance officer",
+      "supply chain sustainability analyst"
+    ],
+    "resilience_roles": [
+      "business continuity planner",
+      "operational resilience consultant",
+      "supply chain adaptation specialist",
+      "resilience planning specialist",
+      "quality improvement specialist",
+      "operational excellence facilitator"
+    ]
+  },
+  "sources": [
+    {
+      "platform": "greenhouse",
+      "board_token": "andurilindustries",
+      "employer": "Anduril Industries",
+      "industry": "Defense technology",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "appliedintuition",
+      "employer": "Applied Intuition",
+      "industry": "Autonomous systems",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "databricks",
+      "employer": "Databricks",
+      "industry": "Data and AI platforms",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "samsara",
+      "employer": "Samsara",
+      "industry": "IoT and operations technology",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "scaleai",
+      "employer": "Scale AI",
+      "industry": "AI data infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "anthropic",
+      "employer": "Anthropic",
+      "industry": "Artificial intelligence",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "formenergy",
+      "employer": "Form Energy",
+      "industry": "Energy storage",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "flyzipline",
+      "employer": "Zipline",
+      "industry": "Autonomous logistics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "zoox",
+      "employer": "Zoox",
+      "industry": "Autonomous mobility",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "nuro",
+      "employer": "Nuro",
+      "industry": "Autonomous robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "aurora",
+      "employer": "Aurora",
+      "industry": "Autonomous mobility",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "relativity",
+      "employer": "Relativity Space",
+      "industry": "Advanced manufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "carbon",
+      "employer": "Carbon",
+      "industry": "Additive manufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "octopusenergy",
+      "employer": "Octopus Energy",
+      "industry": "Clean energy",
+      "default_region_group": "EU/UK",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "northvolt",
+      "employer": "Northvolt",
+      "industry": "Battery manufacturing",
+      "default_region_group": "EU/UK",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "klarna",
+      "employer": "Klarna",
+      "industry": "Financial technology",
+      "default_region_group": "EU/UK",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "wayve",
+      "employer": "Wayve",
+      "industry": "Embodied AI",
+      "default_region_group": "EU/UK",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "canva",
+      "employer": "Canva",
+      "industry": "Digital product technology",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "airwallex",
+      "employer": "Airwallex",
+      "industry": "Financial technology",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "grab",
+      "employer": "Grab",
+      "industry": "Digital platform operations",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "verified_seed_config",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "figure",
+      "employer": "Figure",
+      "industry": "Humanoid robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "gatherai",
+      "employer": "Gather AI",
+      "industry": "Warehouse robotics and supply chain AI",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "neuralink",
+      "employer": "Neuralink",
+      "industry": "Neurotechnology and advanced automation",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "x",
+      "employer": "X",
+      "industry": "AI-enabled supply chain moonshots",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "coreweave",
+      "employer": "CoreWeave",
+      "industry": "AI infrastructure and resilient compute",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "xai",
+      "employer": "xAI",
+      "industry": "AI infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "formic",
+      "employer": "Formic",
+      "industry": "Industrial robotics automation",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ionq",
+      "employer": "IonQ",
+      "industry": "Quantum computing and advanced technology",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "fictiv",
+      "employer": "Fictiv",
+      "industry": "Digital manufacturing platform",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "rebuildmanufacturing",
+      "employer": "Re:Build Manufacturing",
+      "industry": "Industrial technology and advanced manufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "carbonrobotics",
+      "employer": "Carbon Robotics",
+      "industry": "Agricultural robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "NimbleAI",
+      "employer": "Nimble Robotics",
+      "industry": "Warehouse robotics and autonomous supply chain",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "rivr",
+      "employer": "RIVR",
+      "industry": "Delivery robotics and physical AI",
+      "default_region_group": "EU/UK",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "agtonomy",
+      "employer": "Agtonomy",
+      "industry": "Agricultural autonomy",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "Burro",
+      "employer": "Burro",
+      "industry": "Agricultural robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "robust-ai",
+      "employer": "Robust AI",
+      "industry": "Warehouse robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "picklerobot",
+      "employer": "Pickle Robot Company",
+      "industry": "Logistics robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "field-ai",
+      "employer": "Field AI",
+      "industry": "Embodied AI and robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "anybotics",
+      "employer": "ANYbotics",
+      "industry": "Industrial inspection robotics",
+      "default_region_group": "EU/UK",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "sanctuary",
+      "employer": "Sanctuary AI",
+      "industry": "Humanoid robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "ChefRobotics",
+      "employer": "Chef Robotics",
+      "industry": "Food automation robotics",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "MachinaLabs",
+      "employer": "Machina Labs",
+      "industry": "AI-driven manufacturing automation",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "multiplylabs",
+      "employer": "Multiply Labs",
+      "industry": "Robotic biomanufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "perrone-robotics",
+      "employer": "Perrone Robotics",
+      "industry": "Autonomous vehicle systems",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "brightmachines",
+      "employer": "Bright Machines",
+      "industry": "Software-defined manufacturing automation",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "lever",
+      "board_token": "rai",
+      "employer": "Robotics and AI Institute",
+      "industry": "AI and robotics research",
+      "default_region_group": "North America",
+      "source_review_status": "verified_public_board_2026_05",
+      "priority": "high"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "redwoodmaterials",
+      "employer": "Redwood Materials",
+      "industry": "Battery recycling and materials",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "commonwealthfusionsystems",
+      "employer": "Commonwealth Fusion Systems",
+      "industry": "Fusion energy",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "helion",
+      "employer": "Helion",
+      "industry": "Fusion energy",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "antoraenergy",
+      "employer": "Antora Energy",
+      "industry": "Thermal energy storage",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "rondoenergy",
+      "employer": "Rondo Energy",
+      "industry": "Industrial decarbonization",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "twelve",
+      "employer": "Twelve",
+      "industry": "Carbon transformation and clean manufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "charmindustrial",
+      "employer": "Charm Industrial",
+      "industry": "Carbon removal and industrial climate tech",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "heirloom",
+      "employer": "Heirloom",
+      "industry": "Carbon removal",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "electrichydrogen",
+      "employer": "Electric Hydrogen",
+      "industry": "Industrial hydrogen systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "fervoenergy",
+      "employer": "Fervo Energy",
+      "industry": "Geothermal technology",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "arcadia",
+      "employer": "Arcadia",
+      "industry": "Climate software and clean energy",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "moxionpower",
+      "employer": "Moxion Power",
+      "industry": "Battery energy systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "sila",
+      "employer": "Sila",
+      "industry": "Battery materials",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "mitrachem",
+      "employer": "Mitra Chem",
+      "industry": "Battery materials",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ournextenergy",
+      "employer": "Our Next Energy",
+      "industry": "Battery technology",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ascendelements",
+      "employer": "Ascend Elements",
+      "industry": "Battery recycling",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "formlabs",
+      "employer": "Formlabs",
+      "industry": "Digital manufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "instrumental",
+      "employer": "Instrumental",
+      "industry": "Manufacturing AI and quality systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "hadrian",
+      "employer": "Hadrian",
+      "industry": "Advanced manufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "divergent",
+      "employer": "Divergent",
+      "industry": "Digital manufacturing systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "vicarioussurgical",
+      "employer": "Vicarious Surgical",
+      "industry": "Robotic surgery",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ginkgobioworks",
+      "employer": "Ginkgo Bioworks",
+      "industry": "Biotechnology automation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "culturebiosciences",
+      "employer": "Culture Biosciences",
+      "industry": "Bioprocess automation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "synthego",
+      "employer": "Synthego",
+      "industry": "Genome engineering automation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "insitro",
+      "employer": "Insitro",
+      "industry": "AI-enabled biotech",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "recursion",
+      "employer": "Recursion",
+      "industry": "AI-enabled drug discovery",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "benchling",
+      "employer": "Benchling",
+      "industry": "R&D cloud and lab operations",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "shieldai",
+      "employer": "Shield AI",
+      "industry": "Autonomous defense systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "skydio",
+      "employer": "Skydio",
+      "industry": "Autonomous drones",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "waabi",
+      "employer": "Waabi",
+      "industry": "Autonomous trucking AI",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "gatik",
+      "employer": "Gatik",
+      "industry": "Autonomous logistics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "jobyaviation",
+      "employer": "Joby Aviation",
+      "industry": "Advanced air mobility",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "archer",
+      "employer": "Archer",
+      "industry": "Electric aviation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "motional",
+      "employer": "Motional",
+      "industry": "Autonomous mobility",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "torcrobotics",
+      "employer": "Torc Robotics",
+      "industry": "Autonomous trucking",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "kodiakrobotics",
+      "employer": "Kodiak Robotics",
+      "industry": "Autonomous trucking",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "apptronik",
+      "employer": "Apptronik",
+      "industry": "Humanoid robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "agilityrobotics",
+      "employer": "Agility Robotics",
+      "industry": "Humanoid robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "geckorobotics",
+      "employer": "Gecko Robotics",
+      "industry": "Industrial inspection robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "realtimerobotics",
+      "employer": "Realtime Robotics",
+      "industry": "Industrial robotics software",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "foxrobotics",
+      "employer": "Fox Robotics",
+      "industry": "Warehouse robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "symbotic",
+      "employer": "Symbotic",
+      "industry": "Warehouse automation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "aeva",
+      "employer": "Aeva",
+      "industry": "Sensing and autonomy",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "aurorasolar",
+      "employer": "Aurora Solar",
+      "industry": "Clean energy software",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "linevision",
+      "employer": "LineVision",
+      "industry": "Grid analytics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "spanio",
+      "employer": "SPAN",
+      "industry": "Home electrification",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "solarlandscape",
+      "employer": "Solar Landscape",
+      "industry": "Distributed solar",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "sparkcharge",
+      "employer": "SparkCharge",
+      "industry": "EV charging infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "crusoe",
+      "employer": "Crusoe",
+      "industry": "Energy-aware compute infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "lambdalabs",
+      "employer": "Lambda",
+      "industry": "AI infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "togetherai",
+      "employer": "Together AI",
+      "industry": "AI infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "weightsandbiases",
+      "employer": "Weights & Biases",
+      "industry": "ML platform infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "modal",
+      "employer": "Modal",
+      "industry": "Cloud compute orchestration",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "gretelai",
+      "employer": "Gretel",
+      "industry": "Synthetic data and AI",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "snorkelai",
+      "employer": "Snorkel AI",
+      "industry": "AI data infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "verdox",
+      "employer": "Verdox",
+      "industry": "Carbon capture technology",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "lilacsolutions",
+      "employer": "Lilac Solutions",
+      "industry": "Lithium extraction",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "amplypower",
+      "employer": "Amply Power",
+      "industry": "Fleet electrification",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ohmium",
+      "employer": "Ohmium",
+      "industry": "Hydrogen systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "quaiseenergy",
+      "employer": "Quaise Energy",
+      "industry": "Geothermal drilling technology",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "terraformindustries",
+      "employer": "Terraform Industries",
+      "industry": "Climate manufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "verdantrobotics",
+      "employer": "Verdant Robotics",
+      "industry": "Agricultural robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "farmng",
+      "employer": "farm-ng",
+      "industry": "Agricultural robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ironox",
+      "employer": "Iron Ox",
+      "industry": "Agricultural automation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "aigen",
+      "employer": "Aigen",
+      "industry": "Agricultural robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "outrider",
+      "employer": "Outrider",
+      "industry": "Autonomous yard operations",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "serverobotics",
+      "employer": "Serve Robotics",
+      "industry": "Last-mile robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "cartken",
+      "employer": "Cartken",
+      "industry": "Delivery robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "starship",
+      "employer": "Starship Technologies",
+      "industry": "Delivery robotics",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "pathrobotics",
+      "employer": "Path Robotics",
+      "industry": "Industrial robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "dexterity",
+      "employer": "Dexterity",
+      "industry": "Warehouse robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "standardbots",
+      "employer": "Standard Bots",
+      "industry": "Industrial robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "svtrobotics",
+      "employer": "SVT Robotics",
+      "industry": "Industrial automation software",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "vecnarobotics",
+      "employer": "Vecna Robotics",
+      "industry": "Material handling robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "atomicsemi",
+      "employer": "Atomic Semi",
+      "industry": "Semiconductor manufacturing automation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "astranis",
+      "employer": "Astranis",
+      "industry": "Advanced aerospace manufacturing",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "fleetspace",
+      "employer": "Fleet Space",
+      "industry": "Industrial sensing and space technology",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "hysata",
+      "employer": "Hysata",
+      "industry": "Hydrogen technology",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "gilmourspace",
+      "employer": "Gilmour Space",
+      "industry": "Advanced manufacturing and space",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "neara",
+      "employer": "Neara",
+      "industry": "Grid digital twins",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "safetyculture",
+      "employer": "SafetyCulture",
+      "industry": "Operational resilience software",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "go1",
+      "employer": "Go1",
+      "industry": "Workforce learning technology",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "airtrunk",
+      "employer": "AirTrunk",
+      "industry": "Digital infrastructure",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "amberelectric",
+      "employer": "Amber Electric",
+      "industry": "Energy platform",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "harrisonai",
+      "employer": "Harrison.ai",
+      "industry": "Healthcare AI",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "h3dynamics",
+      "employer": "H3 Dynamics",
+      "industry": "Hydrogen robotics and drones",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "suncable",
+      "employer": "SunCable",
+      "industry": "Clean energy infrastructure",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "enpal",
+      "employer": "Enpal",
+      "industry": "Clean energy platform",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "verkor",
+      "employer": "Verkor",
+      "industry": "Battery manufacturing",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "climeworks",
+      "employer": "Climeworks",
+      "industry": "Carbon removal",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "proximafusion",
+      "employer": "Proxima Fusion",
+      "industry": "Fusion energy",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "isaraerospace",
+      "employer": "Isar Aerospace",
+      "industry": "Advanced aerospace manufacturing",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "h2greensteel",
+      "employer": "H2 Green Steel",
+      "industry": "Industrial decarbonization",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "h2pro",
+      "employer": "H2Pro",
+      "industry": "Hydrogen technology",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "synthesia",
+      "employer": "Synthesia",
+      "industry": "AI media platform",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "helsing",
+      "employer": "Helsing",
+      "industry": "Defense AI",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "oxfordionics",
+      "employer": "Oxford Ionics",
+      "industry": "Quantum computing",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "1komma5",
+      "employer": "1KOMMA5°",
+      "industry": "Home electrification",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "deepki",
+      "employer": "Deepki",
+      "industry": "Building sustainability analytics",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "kelvin",
+      "employer": "Kelvin",
+      "industry": "Industrial AI and building operations",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "disperse",
+      "employer": "Disperse",
+      "industry": "Construction analytics and resilience",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "lhyfe",
+      "employer": "Lhyfe",
+      "industry": "Green hydrogen",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "sunfire",
+      "employer": "Sunfire",
+      "industry": "Industrial electrolyzers",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "mistralai",
+      "employer": "Mistral AI",
+      "industry": "AI infrastructure",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "deepmind",
+      "employer": "Google DeepMind",
+      "industry": "Advanced AI research",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "vay",
+      "employer": "Vay",
+      "industry": "Remote and autonomous mobility",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "varjo",
+      "employer": "Varjo",
+      "industry": "Industrial XR",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "oxa",
+      "employer": "Oxa",
+      "industry": "Autonomous mobility software",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "exotec",
+      "employer": "Exotec",
+      "industry": "Warehouse robotics",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "locusrobotics",
+      "employer": "Locus Robotics",
+      "industry": "Warehouse automation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "relayrobotics",
+      "employer": "Relay Robotics",
+      "industry": "Service robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "6river",
+      "employer": "6 River Systems",
+      "industry": "Warehouse robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "plusai",
+      "employer": "Plus",
+      "industry": "Autonomous trucking",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "openai",
+      "employer": "OpenAI",
+      "industry": "Artificial intelligence",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "cohere",
+      "employer": "Cohere",
+      "industry": "AI infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "huggingface",
+      "employer": "Hugging Face",
+      "industry": "Open AI tooling",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "runwayml",
+      "employer": "Runway",
+      "industry": "Generative AI platform",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "perplexity",
+      "employer": "Perplexity",
+      "industry": "AI products and search",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "glean",
+      "employer": "Glean",
+      "industry": "Enterprise AI",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "vastdata",
+      "employer": "VAST Data",
+      "industry": "Data infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "celestialai",
+      "employer": "Celestial AI",
+      "industry": "AI hardware infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "groq",
+      "employer": "Groq",
+      "industry": "AI inference hardware",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "sambanovasystems",
+      "employer": "SambaNova Systems",
+      "industry": "AI infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "lightmatter",
+      "employer": "Lightmatter",
+      "industry": "Photonic computing",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "cordtechnologies",
+      "employer": "Encord",
+      "industry": "AI data operations",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "waabiinnovation",
+      "employer": "Waabi Innovation",
+      "industry": "Autonomous logistics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "adept",
+      "employer": "Adept AI",
+      "industry": "AI automation",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "galvanick",
+      "employer": "Galvanick",
+      "industry": "Industrial cybersecurity and resilience",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ventitechnologies",
+      "employer": "Venti Technologies",
+      "industry": "Autonomous logistics",
+      "default_region_group": "Asia-Pacific",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "nomagic",
+      "employer": "Nomagic",
+      "industry": "Warehouse robotics",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ocadotechnology",
+      "employer": "Ocado Technology",
+      "industry": "Warehouse automation and robotics",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "foxglove",
+      "employer": "Foxglove",
+      "industry": "Robotics developer tools",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "intrinsic",
+      "employer": "Intrinsic",
+      "industry": "Industrial robotics software",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "torchai",
+      "employer": "Torch.AI",
+      "industry": "AI and defense analytics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "palantir",
+      "employer": "Palantir",
+      "industry": "AI-enabled operations and resilience",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "saronic",
+      "employer": "Saronic",
+      "industry": "Autonomous maritime systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "apexai",
+      "employer": "Apex.AI",
+      "industry": "Autonomous systems software",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "gomotive",
+      "employer": "Motive",
+      "industry": "Fleet and operations technology",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "panoai",
+      "employer": "Pano AI",
+      "industry": "Climate resilience and wildfire intelligence",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "saronictechnologies",
+      "employer": "Saronic Technologies",
+      "industry": "Autonomous maritime systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "farmwise",
+      "employer": "FarmWise",
+      "industry": "Agricultural robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "canvasconstruction",
+      "employer": "Canvas",
+      "industry": "Construction robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "builtrobotics",
+      "employer": "Built Robotics",
+      "industry": "Construction autonomy",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "dandelionenergy",
+      "employer": "Dandelion Energy",
+      "industry": "Home geothermal systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "red6",
+      "employer": "Red 6",
+      "industry": "Synthetic training systems",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "andium",
+      "employer": "Andium",
+      "industry": "Industrial IoT and resilience",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "ayarlabs",
+      "employer": "Ayar Labs",
+      "industry": "Optical interconnects for AI infrastructure",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "psiquantum",
+      "employer": "PsiQuantum",
+      "industry": "Quantum computing",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "psiquantumeurope",
+      "employer": "PsiQuantum Europe",
+      "industry": "Quantum computing",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "climateai",
+      "employer": "ClimateAi",
+      "industry": "Climate intelligence",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "tive",
+      "employer": "Tive",
+      "industry": "Supply chain visibility and resilience",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "clearflame",
+      "employer": "ClearFlame",
+      "industry": "Industrial decarbonization",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "redaptive",
+      "employer": "Redaptive",
+      "industry": "Energy optimization",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "braincorp",
+      "employer": "Brain Corp",
+      "industry": "Autonomous service robotics",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "torc",
+      "employer": "Torc",
+      "industry": "Autonomous trucking",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "motionalad",
+      "employer": "Motional AD",
+      "industry": "Autonomous mobility",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "bluerivertechnology",
+      "employer": "Blue River Technology",
+      "industry": "Agricultural autonomy",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "apexcleanenergy",
+      "employer": "Apex Clean Energy",
+      "industry": "Renewable energy",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "heptaairborne",
+      "employer": "Hepta Airborne",
+      "industry": "Infrastructure inspection autonomy",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "voliro",
+      "employer": "Voliro",
+      "industry": "Industrial inspection robotics",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "anyboticsuk",
+      "employer": "ANYbotics UK",
+      "industry": "Industrial inspection robotics",
+      "default_region_group": "EU/UK",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "moonhub",
+      "employer": "Moonhub",
+      "industry": "AI workforce tools",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "harbinger",
+      "employer": "Harbinger",
+      "industry": "Electric commercial vehicles",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    },
+    {
+      "platform": "greenhouse",
+      "board_token": "monarchtractor",
+      "employer": "Monarch Tractor",
+      "industry": "Agricultural autonomy",
+      "default_region_group": "North America",
+      "source_review_status": "curated_candidate",
+      "priority": "medium"
+    }
+  ]
+}

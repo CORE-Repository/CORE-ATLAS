@@ -1,0 +1,139 @@
+{
+  "notes": [
+    "Queries target Google Jobs through SerpAPI.",
+    "The collector reads the API key from SERPAPI_KEY by default.",
+    "Keep each query's location at country scale (or broader, e.g. Europe) to limit API calls versus city-level matrices.",
+    "Use the paper's final 12-month window when configuring date filters externally; Google Jobs availability varies by query and region."
+  ],
+  "queries": [
+    {
+      "query": "\"AI Product Manager\" (responsible AI OR human-centered OR sustainability OR resilience)",
+      "label": "stem_ai_product_manager",
+      "target_label": "STEM",
+      "region_group": "North America",
+      "location": "United States",
+      "pages": 3
+    },
+    {
+      "query": "\"Robotics Systems Engineer\" (human-robot OR automation OR smart manufacturing OR safety)",
+      "label": "stem_robotics_systems_engineer",
+      "target_label": "STEM",
+      "region_group": "North America",
+      "location": "United States",
+      "pages": 3
+    },
+    {
+      "query": "\"Sustainable Manufacturing Engineer\" (automation OR digital twin OR energy efficiency OR resilience)",
+      "label": "stem_sustainable_manufacturing_engineer",
+      "target_label": "STEM",
+      "region_group": "North America",
+      "location": "United States",
+      "pages": 3
+    },
+    {
+      "query": "\"Cybersecurity Architect\" (resilience OR risk management OR business continuity OR AI)",
+      "label": "stem_cybersecurity_architect",
+      "target_label": "STEM",
+      "region_group": "North America",
+      "location": "United States",
+      "pages": 3
+    },
+    {
+      "query": "\"Data Scientist\" (sustainability OR workforce OR responsible AI OR resilience)",
+      "label": "stem_data_scientist",
+      "target_label": "STEM",
+      "region_group": "North America",
+      "location": "United States",
+      "pages": 3
+    },
+    {
+      "query": "\"Digital Twin Engineer\" (sustainability OR manufacturing OR resilience OR human-centered)",
+      "label": "stem_digital_twin_engineer",
+      "target_label": "STEM",
+      "region_group": "EU/UK",
+      "location": "Europe",
+      "pages": 3
+    },
+    {
+      "query": "\"Machine Learning Engineer\" (responsible AI OR sustainability OR resilience OR human-centered)",
+      "label": "stem_machine_learning_engineer",
+      "target_label": "STEM",
+      "region_group": "EU/UK",
+      "location": "Europe",
+      "pages": 3
+    },
+    {
+      "query": "\"Automation Engineer\" (smart manufacturing OR sustainability OR safety OR resilience)",
+      "label": "stem_automation_engineer",
+      "target_label": "STEM",
+      "region_group": "Asia-Pacific",
+      "location": "Singapore",
+      "pages": 3
+    },
+    {
+      "query": "\"ESG Program Manager\" (AI OR digital transformation OR resilience OR workforce)",
+      "label": "nonstem_esg_program_manager",
+      "target_label": "Non-STEM",
+      "region_group": "North America",
+      "location": "United States",
+      "pages": 3
+    },
+    {
+      "query": "\"Learning Experience Designer\" (AI OR workforce transformation OR human-centered OR sustainability)",
+      "label": "nonstem_learning_experience_designer",
+      "target_label": "Non-STEM",
+      "region_group": "North America",
+      "location": "United States",
+      "pages": 3
+    },
+    {
+      "query": "\"Workforce Development Strategist\" (AI OR digital transformation OR sustainability OR resilience)",
+      "label": "nonstem_workforce_development_strategist",
+      "target_label": "Non-STEM",
+      "region_group": "North America",
+      "location": "United States",
+      "pages": 3
+    },
+    {
+      "query": "\"Digital Transformation Consultant\" (human-centered OR sustainability OR resilience OR AI)",
+      "label": "nonstem_digital_transformation_consultant",
+      "target_label": "Non-STEM",
+      "region_group": "EU/UK",
+      "location": "Europe",
+      "pages": 3
+    },
+    {
+      "query": "\"Sustainability Program Director\" (AI OR automation OR resilience OR workforce)",
+      "label": "nonstem_sustainability_program_director",
+      "target_label": "Non-STEM",
+      "region_group": "EU/UK",
+      "location": "Europe",
+      "pages": 3
+    },
+    {
+      "query": "\"Organizational Resilience Lead\" (AI OR digital transformation OR workforce OR sustainability)",
+      "label": "nonstem_organizational_resilience_lead",
+      "target_label": "Non-STEM",
+      "region_group": "EU/UK",
+      "location": "Europe",
+      "pages": 3
+    },
+    {
+      "query": "\"Responsible AI Program Manager\" (human-centered OR governance OR workforce OR sustainability)",
+      "label": "nonstem_responsible_ai_program_manager",
+      "target_label": "Non-STEM",
+      "region_group": "Asia-Pacific",
+      "location": "Singapore",
+      "pages": 3
+    },
+    {
+      "query": "\"Change Management Lead\" (AI OR digital transformation OR sustainability OR resilience)",
+      "label": "nonstem_change_management_lead",
+      "target_label": "Non-STEM",
+      "region_group": "Asia-Pacific",
+      "location": "Australia",
+      "pages": 3
+    }
+  ]
+}
+

@@ -1,0 +1,8 @@
+Public ATS job-posting collection generated from public Greenhouse and Lever boards.
+
+Acquisition path:
+- Source-board configuration: config/public_ats_sources.json
+- Collector: scripts/job_pipeline.py
+
+These raw collected CSV files are not tracked in git. Recreate them by rerunning the
+ATS collection flow against the configured public employer boards.

@@ -1,0 +1,13 @@
+{
+  "frameworkName": "CORE-ATLAS",
+  "frameworkTitle": "An ESCO-linked Industry 5.0 skill and credential mapping framework",
+  "period": "24h",
+  "snapshotDate": "2026-05-26",
+  "totalTokens": 39557602,
+  "totalRequests": 12951,
+  "responsesAndChatCompletions": 12951,
+  "spendUsd": 41.483154,
+  "spendCapUsd": 50.0,
+  "creditBalanceUsd": 21.67,
+  "source": "OpenAI usage exports: paper-package/completions_usage_2026-05-22_2026-05-26.json and paper-package/cost_2026-05-22_2026-05-26.json"
+}

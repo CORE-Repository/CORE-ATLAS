@@ -1,0 +1,9 @@
+ESCO v1.2.1 reference data.
+
+Primary source:
+https://esco.ec.europa.eu/en/use-esco/download
+
+Local files in this directory were used during development but are not tracked in git.
+To recreate this source directory, download the ESCO release files referenced by the
+project and place them here, including the essential occupation-skill edge export used
+by the canonical pipeline.

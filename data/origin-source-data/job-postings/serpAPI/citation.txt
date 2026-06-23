@@ -1,0 +1,11 @@
+Google Jobs / SerpAPI collection used for Industry 5.0 role discovery.
+
+Acquisition path:
+- Query configs: config/serpapi_queries.json, config/serpapi_query_matrix.json,
+  config/serpapi_full_run_matrix.json, config/serpapi_full_run_nonstem_gap.json,
+  config/serpapi_full_run_followup.json
+- Collector: scripts/job_pipeline.py
+- Provider: https://serpapi.com/
+
+These collected CSV files are not tracked in git. Recreate them by rerunning the
+SerpAPI collection flow with valid API credentials and the saved query configs.

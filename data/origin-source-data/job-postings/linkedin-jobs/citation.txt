@@ -1,0 +1,2 @@
+https://www.kaggle.com/datasets/abbas829/linkedin-job-postings-rdb
+https://data.world/sarose22/linkedin-job-postings-rdb

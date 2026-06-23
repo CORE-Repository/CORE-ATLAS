@@ -1,0 +1,6 @@
+Synthetic learner-profile dataset created for this study.
+
+The profiles are research-authored synthetic personas used for pathway and transition
+analysis. The working JSONL payload is intentionally not tracked in git in this repo
+layout. If needed, regenerate or restore the local synthetic profile file in this
+directory before running the canonical pipeline.

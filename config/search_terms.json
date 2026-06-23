@@ -1,0 +1,112 @@
+{
+  "study_window": {
+    "default_months_back": 12,
+    "as_of_date": "2026-05-11"
+  },
+  "quota_targets": {
+    "stem": 500,
+    "non_stem": 500,
+    "region_distribution": {
+      "North America": 0.4,
+      "EU/UK": 0.4,
+      "Asia-Pacific": 0.2
+    }
+  },
+  "stem_role_terms": [
+    "AI Product Manager",
+    "Robotics Systems Engineer",
+    "Sustainable Manufacturing Engineer",
+    "Cybersecurity Architect",
+    "Data Scientist",
+    "Smart Systems Analyst",
+    "Digital Twin Engineer",
+    "Machine Learning Engineer",
+    "Industrial Data Engineer",
+    "Automation Engineer",
+    "Human-Robot Interaction Engineer",
+    "Cloud Security Architect"
+  ],
+  "non_stem_role_terms": [
+    "ESG Program Manager",
+    "Learning Experience Designer",
+    "Workforce Development Strategist",
+    "Digital Transformation Consultant",
+    "Sustainability Program Director",
+    "Organizational Resilience Lead",
+    "Change Management Lead",
+    "Responsible AI Program Manager",
+    "People Analytics Manager",
+    "Climate Strategy Manager",
+    "Business Continuity Manager",
+    "Circular Economy Program Manager"
+  ],
+  "industry_5_0_dimension_terms": {
+    "human_centricity": [
+      "human-centered",
+      "human centric",
+      "human-centric",
+      "worker well-being",
+      "employee experience",
+      "workforce development",
+      "learning experience",
+      "responsible AI",
+      "human-machine collaboration",
+      "human-robot interaction",
+      "accessibility",
+      "inclusion",
+      "ergonomics",
+      "safety culture",
+      "change management"
+    ],
+    "sustainability": [
+      "sustainability",
+      "sustainable manufacturing",
+      "ESG",
+      "circular economy",
+      "decarbonization",
+      "carbon reduction",
+      "climate",
+      "life cycle assessment",
+      "lifecycle assessment",
+      "energy efficiency",
+      "environmental compliance",
+      "responsible sourcing",
+      "waste reduction",
+      "net zero"
+    ],
+    "resilience": [
+      "resilience",
+      "resilient",
+      "business continuity",
+      "risk management",
+      "supply chain resilience",
+      "crisis response",
+      "scenario planning",
+      "adaptive systems",
+      "reliability",
+      "redundancy",
+      "incident response",
+      "operational risk",
+      "organizational adaptability"
+    ],
+    "technology": [
+      "artificial intelligence",
+      "AI",
+      "machine learning",
+      "robotics",
+      "automation",
+      "cyber-physical",
+      "digital twin",
+      "smart manufacturing",
+      "IoT",
+      "internet of things",
+      "advanced analytics",
+      "cloud platform",
+      "cybersecurity",
+      "data science",
+      "industrial data",
+      "predictive maintenance"
+    ]
+  }
+}
+

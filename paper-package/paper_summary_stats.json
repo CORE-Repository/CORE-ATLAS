@@ -1,0 +1,943 @@
+{
+  "frameworkName": "CORE-ATLAS",
+  "frameworkTitle": "An ESCO-linked Industry 5.0 skill and credential mapping framework",
+  "frameworkFamily": "Credential Outcome Recognition Ecosystem",
+  "generatedAt": "2026-06-23T00:51:36Z",
+  "sourceGraphRoot": "/Users/johcuneo/Coding/CORE-ATLAS-project/data/fully-mapped-graph",
+  "manifest": {
+    "generatedAt": "2026-05-26T11:49:37+00:00",
+    "sourceRoot": "data/origin-source-data",
+    "graphRoot": "data/fully-mapped-graph",
+    "model": "gpt-4o-mini",
+    "promptVersion": "fully-mapped-graph-v1",
+    "inputs": [
+      {
+        "key": "esco_jsonld",
+        "path": "data/origin-source-data/ESCO/esco-v1.2.1.json-ld",
+        "sha256": "34534999ff31e441509b25baf81f720f69166663bcbe0e7a87bfae5087135e0d",
+        "bytes": 656688672
+      },
+      {
+        "key": "esco_essential",
+        "path": "data/origin-source-data/ESCO/esco_essential.csv",
+        "sha256": "6f05c183d88941043f1e35597ea7f8fa52a04ac3523535cd4b35ac110e9c6e28",
+        "bytes": 11995661
+      },
+      {
+        "key": "coursera",
+        "path": "data/origin-source-data/coursera-data-kaggle/courses_en.csv",
+        "sha256": "6ec6c8c14ee63e29309503f94c40a1c5cacb865f403a1df45deb06d1a5a67a1c",
+        "bytes": 10543467
+      },
+      {
+        "key": "profiles",
+        "path": "data/origin-source-data/user_profiles/synthetic/profiles.jsonl",
+        "sha256": "97e4b514a345cd0995193cb46ead53858dd99aae4acdfc39c068cc7fc677f7dd",
+        "bytes": 21272
+      },
+      {
+        "key": "ats",
+        "path": "data/origin-source-data/job-postings/ats-scraper/ats_jobs_expanded_2026-05-24.csv",
+        "sha256": "2c9d70c2c353aa76990dbd492a69a18853d975cad28be2dbfbe94b935c312442",
+        "bytes": 57851034
+      },
+      {
+        "key": "serpapi",
+        "path": "data/origin-source-data/job-postings/serpAPI/serpapi_jobs_all_deduped_2026-05-24.csv",
+        "sha256": "32f92666c8adf17bad6de4ff513afcfd68f1a3568557f7a85070fb14771bd3b5",
+        "bytes": 20883881
+      },
+      {
+        "key": "linkedin",
+        "path": "data/origin-source-data/job-postings/linkedin-jobs/LinkedIn_RDB_three.csv",
+        "sha256": "20a0be3c62423b34ae2e6fa87cc0e129ef11114c8e5b3caf088d6f5c6e47555b",
+        "bytes": 26010896
+      }
+    ],
+    "counts": {
+      "profiles": 20,
+      "jobPostings": 16022,
+      "strictJobPostings": 695,
+      "microcredentials": 5411,
+      "escoOccupations": 2939,
+      "industry5Occupations": 264,
+      "escoSkills": 10535,
+      "graphNodes": 19600,
+      "graphEdges": 106309
+    }
+  },
+  "coverage": {
+    "generatedAt": "2026-05-26T11:49:37+00:00",
+    "profiles": {
+      "total": 20,
+      "processedEntities": 20,
+      "mappedOccupationEntities": 15,
+      "occupationMatchedEntities": 15,
+      "skillMatchedEntities": 20,
+      "skillPhrases": 315,
+      "mappedSkillPhrases": 185
+    },
+    "job_postings": {
+      "total": 16022,
+      "eligibleEntities": 695,
+      "processedEntities": 695,
+      "mappedOccupationEntities": 583,
+      "occupationMatchedEntities": 583,
+      "skillMatchedEntities": 684,
+      "skillPhrases": 7124,
+      "mappedSkillPhrases": 4738
+    },
+    "microcredentials": {
+      "total": 5411,
+      "processedEntities": 5404,
+      "skillMatchedEntities": 5224,
+      "skillPhrases": 66713,
+      "mappedSkillPhrases": 39962
+    },
+    "esco": {
+      "occupations": 2939,
+      "industry5Occupations": 264,
+      "skills": 10535,
+      "essentialEdges": 60152
+    },
+    "graph": {
+      "nodes": 19600,
+      "edges": 106309
+    }
+  },
+  "counts": {
+    "jobs": {
+      "uniqueCanonical": 16022,
+      "sourceOccurrences": 16116,
+      "broadThematicIndustry5Unique": 1666,
+      "broadThematicIndustry5SharePct": 10.4,
+      "strictIndustry5Unique": 695,
+      "strictIndustry5Occurrences": 695,
+      "strictIndustry5SharePct": 4.3,
+      "rawSourceRows": {
+        "public_ats": 6929,
+        "job_search_api": 2859,
+        "linkedin": 6328
+      },
+      "strictStemMix": {
+        "STEM": {
+          "uniqueCount": 454,
+          "occurrenceCount": 454,
+          "sharePct": 65.3
+        },
+        "Non-STEM": {
+          "uniqueCount": 232,
+          "occurrenceCount": 232,
+          "sharePct": 33.4
+        },
+        "Review": {
+          "uniqueCount": 9,
+          "occurrenceCount": 9,
+          "sharePct": 1.3
+        }
+      },
+      "strictSourceMix": [
+        {
+          "sourceType": "public_ats",
+          "uniqueCount": 473,
+          "occurrenceCount": 473
+        },
+        {
+          "sourceType": "job_search_api",
+          "uniqueCount": 222,
+          "occurrenceCount": 222
+        }
+      ],
+      "broadSourceMix": [
+        {
+          "sourceType": "public_ats",
+          "broadThematicCount": 1008,
+          "strictCount": 473,
+          "dateExcludedCount": 535,
+          "screenExcludedCount": 0
+        },
+        {
+          "sourceType": "job_search_api",
+          "broadThematicCount": 570,
+          "strictCount": 222,
+          "dateExcludedCount": 348,
+          "screenExcludedCount": 0
+        },
+        {
+          "sourceType": "linkedin",
+          "broadThematicCount": 88,
+          "strictCount": 0,
+          "dateExcludedCount": 88,
+          "screenExcludedCount": 0
+        }
+      ],
+      "strictRegionMix": [
+        {
+          "regionGroup": "North America",
+          "uniqueCount": 535
+        },
+        {
+          "regionGroup": "EU/UK",
+          "uniqueCount": 89
+        },
+        {
+          "regionGroup": "Asia-Pacific",
+          "uniqueCount": 71
+        }
+      ],
+      "dateExclusionBreakdown": [
+        {
+          "sourceType": "public_ats",
+          "dateExcludedCount": 535,
+          "missingOrUnusableDateCount": 0,
+          "afterAsOfCount": 530
+        },
+        {
+          "sourceType": "job_search_api",
+          "dateExcludedCount": 348,
+          "missingOrUnusableDateCount": 226,
+          "afterAsOfCount": 122
+        },
+        {
+          "sourceType": "linkedin",
+          "dateExcludedCount": 88,
+          "missingOrUnusableDateCount": 88,
+          "afterAsOfCount": 0
+        }
+      ],
+      "postingDateCompleteness": [
+        {
+          "sourceType": "public_ats",
+          "totalRows": 6929,
+          "missingDateCount": 0,
+          "missingDateSharePct": 0.0
+        },
+        {
+          "sourceType": "linkedin",
+          "totalRows": 6234,
+          "missingDateCount": 6234,
+          "missingDateSharePct": 100.0
+        },
+        {
+          "sourceType": "job_search_api",
+          "totalRows": 2859,
+          "missingDateCount": 1110,
+          "missingDateSharePct": 38.8
+        }
+      ],
+      "finalMappedBySource": [
+        {
+          "sourceType": "public_ats",
+          "strictJobs": 473,
+          "strictOccupationMappedJobs": 400,
+          "strictSkillMappedJobs": 463,
+          "occupationsReachedAllRanks": 189,
+          "occupationsReachedRank1": 110
+        },
+        {
+          "sourceType": "job_search_api",
+          "strictJobs": 222,
+          "strictOccupationMappedJobs": 183,
+          "strictSkillMappedJobs": 221,
+          "occupationsReachedAllRanks": 148,
+          "occupationsReachedRank1": 84
+        },
+        {
+          "sourceType": "linkedin",
+          "strictJobs": 0,
+          "strictOccupationMappedJobs": 0,
+          "strictSkillMappedJobs": 0,
+          "occupationsReachedAllRanks": 0,
+          "occupationsReachedRank1": 0
+        }
+      ],
+      "strictOccupationMatchedEntities": 583,
+      "strictSkillMatchedEntities": 684,
+      "strictSkillPhraseTotal": 7124,
+      "strictMappedSkillPhraseTotal": 4738,
+      "strictOccupationReachAnyRank": 264,
+      "strictOccupationReachPrimaryRank1": 156,
+      "strictPrimaryOccupationsSupportedByAtLeast3Jobs": 48,
+      "strictPrimaryOccupationsSupportedByAtLeast5Jobs": 33
+    },
+    "microcredentials": {
+      "total": 5411,
+      "coursesWithSkillRows": 5403,
+      "coursesWithMappedSkill": 5224,
+      "coursesWithoutSkillRows": 8,
+      "skillPhraseTotal": 66713,
+      "mappedSkillPhraseTotal": 39962,
+      "averageLlmTextLength": 1907.6,
+      "averageMappedSkillsPerCourse": 7.65
+    },
+    "esco": {
+      "occupationsTotal": 2939,
+      "skillsTotal": 10535,
+      "essentialEdges": 60152
+    },
+    "overlap": {
+      "demandedSkillsDistinct": 1055,
+      "suppliedSkillsDistinct": 4016,
+      "overlapSkillsDistinct": 897,
+      "demandOnlySkillsDistinct": 158,
+      "credentialEntitiesTouchingDemand": 4928
+    },
+    "graph": {
+      "canonicalNodeCount": 19600,
+      "canonicalEdgeCount": 106309,
+      "paperOverlapNodeCount": 6247,
+      "paperOverlapLinkCount": 23120
+    },
+    "paperStemAnalysis": {
+      "postingCount": 454,
+      "skillPhraseTotal": 4731,
+      "mappedSkillPhraseTotal": 2956,
+      "demandedSkillsDistinct": 734,
+      "coveredDemandedSkillsDistinct": 645,
+      "gapSkillsDistinct": 89,
+      "coveragePct": 87.9
+    }
+  },
+  "quality": {
+    "jobRank1OccupationConfidence": {
+      "high": {
+        "count": 458,
+        "sharePct": 78.6
+      },
+      "medium": {
+        "count": 113,
+        "sharePct": 19.4
+      },
+      "low": {
+        "count": 12,
+        "sharePct": 2.1
+      }
+    },
+    "jobSkillConfidence": {
+      "high": {
+        "count": 2002,
+        "sharePct": 42.3
+      },
+      "medium": {
+        "count": 1770,
+        "sharePct": 37.4
+      },
+      "low": {
+        "count": 966,
+        "sharePct": 20.4
+      }
+    },
+    "courseSkillConfidence": {
+      "high": {
+        "count": 19802,
+        "sharePct": 49.6
+      },
+      "medium": {
+        "count": 14214,
+        "sharePct": 35.6
+      },
+      "low": {
+        "count": 5946,
+        "sharePct": 14.9
+      }
+    },
+    "microcredentialCategoryPhraseCoverage": [
+      {
+        "category": "Personal Development",
+        "phraseCount": 2723,
+        "mappedPhraseCount": 1900,
+        "mappingRatePct": 69.8
+      },
+      {
+        "category": "Social Sciences",
+        "phraseCount": 6176,
+        "mappedPhraseCount": 4289,
+        "mappingRatePct": 69.4
+      },
+      {
+        "category": "Business",
+        "phraseCount": 6939,
+        "mappedPhraseCount": 4815,
+        "mappingRatePct": 69.4
+      },
+      {
+        "category": "Health",
+        "phraseCount": 9310,
+        "mappedPhraseCount": 6210,
+        "mappingRatePct": 66.7
+      },
+      {
+        "category": "Arts And Humanities",
+        "phraseCount": 4795,
+        "mappedPhraseCount": 3143,
+        "mappingRatePct": 65.5
+      },
+      {
+        "category": "Language Learning",
+        "phraseCount": 1816,
+        "mappedPhraseCount": 1153,
+        "mappingRatePct": 63.5
+      },
+      {
+        "category": "Physical Science And Engineering",
+        "phraseCount": 9096,
+        "mappedPhraseCount": 5458,
+        "mappingRatePct": 60.0
+      },
+      {
+        "category": "Information Technology",
+        "phraseCount": 8505,
+        "mappedPhraseCount": 4393,
+        "mappingRatePct": 51.7
+      },
+      {
+        "category": "Data Science",
+        "phraseCount": 8476,
+        "mappedPhraseCount": 4320,
+        "mappingRatePct": 51.0
+      },
+      {
+        "category": "Computer Science",
+        "phraseCount": 8134,
+        "mappedPhraseCount": 4077,
+        "mappingRatePct": 50.1
+      },
+      {
+        "category": "Math And Logic",
+        "phraseCount": 743,
+        "mappedPhraseCount": 204,
+        "mappingRatePct": 27.5
+      }
+    ],
+    "zeroMappedCoursesByCategory": [
+      {
+        "category": "Data Science",
+        "zeroMappedCourses": 34
+      },
+      {
+        "category": "Computer Science",
+        "zeroMappedCourses": 33
+      },
+      {
+        "category": "Information Technology",
+        "zeroMappedCourses": 33
+      },
+      {
+        "category": "Physical Science And Engineering",
+        "zeroMappedCourses": 30
+      },
+      {
+        "category": "Math And Logic",
+        "zeroMappedCourses": 17
+      },
+      {
+        "category": "Health",
+        "zeroMappedCourses": 12
+      },
+      {
+        "category": "Arts And Humanities",
+        "zeroMappedCourses": 11
+      },
+      {
+        "category": "Business",
+        "zeroMappedCourses": 8
+      },
+      {
+        "category": "Language Learning",
+        "zeroMappedCourses": 4
+      },
+      {
+        "category": "Social Sciences",
+        "zeroMappedCourses": 4
+      },
+      {
+        "category": "Personal Development",
+        "zeroMappedCourses": 1
+      }
+    ],
+    "orphanReferenceCounts": {
+      "jobSkill": 0,
+      "jobOccupation": 0,
+      "courseSkill": 0
+    }
+  },
+  "rankings": {
+    "topPrimaryOccupations": [
+      {
+        "occupationLabel": "data scientist",
+        "jobCount": 38
+      },
+      {
+        "occupationLabel": "embedded systems software developer",
+        "jobCount": 36
+      },
+      {
+        "occupationLabel": "robotics engineer",
+        "jobCount": 36
+      },
+      {
+        "occupationLabel": "product manager",
+        "jobCount": 23
+      },
+      {
+        "occupationLabel": "research engineer",
+        "jobCount": 20
+      },
+      {
+        "occupationLabel": "manufacturing engineer",
+        "jobCount": 16
+      },
+      {
+        "occupationLabel": "architect",
+        "jobCount": 15
+      },
+      {
+        "occupationLabel": "data warehouse designer",
+        "jobCount": 14
+      },
+      {
+        "occupationLabel": "test engineer",
+        "jobCount": 14
+      },
+      {
+        "occupationLabel": "robotics engineering technician",
+        "jobCount": 13
+      },
+      {
+        "occupationLabel": "electrical engineer",
+        "jobCount": 12
+      },
+      {
+        "occupationLabel": "operations manager",
+        "jobCount": 12
+      },
+      {
+        "occupationLabel": "automation engineer",
+        "jobCount": 11
+      },
+      {
+        "occupationLabel": "director of compliance and information security in gambling",
+        "jobCount": 11
+      },
+      {
+        "occupationLabel": "rental service representative in other machinery, equipment and tangible goods",
+        "jobCount": 11
+      }
+    ],
+    "topDemandedSkills": [
+      {
+        "skillLabel": "use data processing techniques",
+        "phraseCount": 160
+      },
+      {
+        "skillLabel": "robotics",
+        "phraseCount": 108
+      },
+      {
+        "skillLabel": "utilise computer-aided software engineering tools",
+        "phraseCount": 89
+      },
+      {
+        "skillLabel": "R",
+        "phraseCount": 73
+      },
+      {
+        "skillLabel": "logistics",
+        "phraseCount": 59
+      },
+      {
+        "skillLabel": "use computer-aided engineering systems",
+        "phraseCount": 57
+      },
+      {
+        "skillLabel": "solution deployment",
+        "phraseCount": 56
+      },
+      {
+        "skillLabel": "plan",
+        "phraseCount": 53
+      },
+      {
+        "skillLabel": "software architecture models",
+        "phraseCount": 52
+      },
+      {
+        "skillLabel": "ICT system integration",
+        "phraseCount": 51
+      },
+      {
+        "skillLabel": "Python (computer programming)",
+        "phraseCount": 49
+      },
+      {
+        "skillLabel": "systems development life-cycle",
+        "phraseCount": 43
+      },
+      {
+        "skillLabel": "write technical reports",
+        "phraseCount": 41
+      },
+      {
+        "skillLabel": "warehouse operations",
+        "phraseCount": 40
+      },
+      {
+        "skillLabel": "project management",
+        "phraseCount": 39
+      },
+      {
+        "skillLabel": "use office systems",
+        "phraseCount": 37
+      },
+      {
+        "skillLabel": "keep up with digital transformation of industrial processes",
+        "phraseCount": 36
+      },
+      {
+        "skillLabel": "perform data analysis",
+        "phraseCount": 35
+      },
+      {
+        "skillLabel": "use methods of logistical data analysis",
+        "phraseCount": 35
+      },
+      {
+        "skillLabel": "risk management",
+        "phraseCount": 34
+      }
+    ],
+    "topOverlapSkillsByCredentialSupport": [
+      {
+        "skillLabel": "use data processing techniques",
+        "credentialCount": 668
+      },
+      {
+        "skillLabel": "R",
+        "credentialCount": 635
+      },
+      {
+        "skillLabel": "use specific data analysis software",
+        "credentialCount": 455
+      },
+      {
+        "skillLabel": "use methods of logistical data analysis",
+        "credentialCount": 360
+      },
+      {
+        "skillLabel": "C++",
+        "credentialCount": 340
+      },
+      {
+        "skillLabel": "perform data analysis",
+        "credentialCount": 330
+      },
+      {
+        "skillLabel": "communication",
+        "credentialCount": 318
+      },
+      {
+        "skillLabel": "plan",
+        "credentialCount": 290
+      },
+      {
+        "skillLabel": "use methodologies for user-centered design",
+        "credentialCount": 255
+      },
+      {
+        "skillLabel": "3D modelling",
+        "credentialCount": 241
+      },
+      {
+        "skillLabel": "Python (computer programming)",
+        "credentialCount": 224
+      },
+      {
+        "skillLabel": "writing techniques",
+        "credentialCount": 198
+      },
+      {
+        "skillLabel": "risk management",
+        "credentialCount": 193
+      },
+      {
+        "skillLabel": "3D body scanning technologies",
+        "credentialCount": 184
+      },
+      {
+        "skillLabel": "systems development life-cycle",
+        "credentialCount": 182
+      },
+      {
+        "skillLabel": "ethics",
+        "credentialCount": 177
+      },
+      {
+        "skillLabel": "utilise decision support system",
+        "credentialCount": 176
+      },
+      {
+        "skillLabel": "C#",
+        "credentialCount": 160
+      },
+      {
+        "skillLabel": "utilise computer-aided software engineering tools",
+        "credentialCount": 157
+      },
+      {
+        "skillLabel": "solution deployment",
+        "credentialCount": 148
+      }
+    ],
+    "topUnmappedJobSkillPhrases": [
+      {
+        "skillPhrase": "machine learning",
+        "phraseCount": 36
+      },
+      {
+        "skillPhrase": "distributed systems",
+        "phraseCount": 28
+      },
+      {
+        "skillPhrase": "computer vision",
+        "phraseCount": 26
+      },
+      {
+        "skillPhrase": "drone delivery systems",
+        "phraseCount": 20
+      },
+      {
+        "skillPhrase": "SQL",
+        "phraseCount": 18
+      },
+      {
+        "skillPhrase": "AI/deep learning",
+        "phraseCount": 14
+      },
+      {
+        "skillPhrase": "Connected Operations Cloud",
+        "phraseCount": 13
+      },
+      {
+        "skillPhrase": "laser systems",
+        "phraseCount": 13
+      },
+      {
+        "skillPhrase": "cloud infrastructure",
+        "phraseCount": 12
+      },
+      {
+        "skillPhrase": "Apache Spark",
+        "phraseCount": 11
+      },
+      {
+        "skillPhrase": "MLOps",
+        "phraseCount": 11
+      },
+      {
+        "skillPhrase": "PyTorch",
+        "phraseCount": 11
+      },
+      {
+        "skillPhrase": "generative AI",
+        "phraseCount": 11
+      },
+      {
+        "skillPhrase": "machine learning engineering",
+        "phraseCount": 11
+      },
+      {
+        "skillPhrase": "program management",
+        "phraseCount": 11
+      },
+      {
+        "skillPhrase": "stakeholder management",
+        "phraseCount": 11
+      },
+      {
+        "skillPhrase": "throughput optimization",
+        "phraseCount": 9
+      },
+      {
+        "skillPhrase": "AI",
+        "phraseCount": 8
+      },
+      {
+        "skillPhrase": "AWS",
+        "phraseCount": 8
+      },
+      {
+        "skillPhrase": "ERP systems",
+        "phraseCount": 8
+      }
+    ],
+    "topUnmappedCourseSkillPhrases": [
+      {
+        "skillPhrase": "prompt engineering",
+        "phraseCount": 130
+      },
+      {
+        "skillPhrase": "generative AI",
+        "phraseCount": 108
+      },
+      {
+        "skillPhrase": "responsible AI",
+        "phraseCount": 89
+      },
+      {
+        "skillPhrase": "machine learning",
+        "phraseCount": 69
+      },
+      {
+        "skillPhrase": "policy analysis",
+        "phraseCount": 62
+      },
+      {
+        "skillPhrase": "systems thinking",
+        "phraseCount": 58
+      },
+      {
+        "skillPhrase": "deep learning",
+        "phraseCount": 46
+      },
+      {
+        "skillPhrase": "active listening",
+        "phraseCount": 45
+      },
+      {
+        "skillPhrase": "large language models",
+        "phraseCount": 44
+      },
+      {
+        "skillPhrase": "storytelling",
+        "phraseCount": 42
+      },
+      {
+        "skillPhrase": "ChatGPT",
+        "phraseCount": 41
+      },
+      {
+        "skillPhrase": "SQL",
+        "phraseCount": 41
+      },
+      {
+        "skillPhrase": "stress management",
+        "phraseCount": 39
+      },
+      {
+        "skillPhrase": "data visualization",
+        "phraseCount": 38
+      },
+      {
+        "skillPhrase": "computer vision",
+        "phraseCount": 35
+      },
+      {
+        "skillPhrase": "Generative AI",
+        "phraseCount": 34
+      },
+      {
+        "skillPhrase": "case study analysis",
+        "phraseCount": 33
+      },
+      {
+        "skillPhrase": "supervised learning",
+        "phraseCount": 33
+      },
+      {
+        "skillPhrase": "collaboration",
+        "phraseCount": 32
+      },
+      {
+        "skillPhrase": "unsupervised learning",
+        "phraseCount": 32
+      }
+    ]
+  },
+  "llmOperations24h": {
+    "frameworkName": "CORE-ATLAS",
+    "frameworkTitle": "An ESCO-linked Industry 5.0 skill and credential mapping framework",
+    "period": "24h",
+    "snapshotDate": "2026-05-26",
+    "totalTokens": 39557602,
+    "totalRequests": 12951,
+    "responsesAndChatCompletions": 12951,
+    "spendUsd": 41.483154,
+    "spendCapUsd": 50.0,
+    "creditBalanceUsd": 21.67,
+    "source": "OpenAI usage exports: paper-package/completions_usage_2026-05-22_2026-05-26.json and paper-package/cost_2026-05-22_2026-05-26.json",
+    "derived": {
+      "avgTokensPerRequest": 3054.4,
+      "avgCostPerRequestUsd": 0.003203,
+      "avgCostPerMillionTokensUsd": 1.05,
+      "successfulPipelineCallsInFinalDb": 13087,
+      "requestToSuccessfulCallRatio": 0.99,
+      "avgCostPerProcessedEntityUsd": 0.0068
+    }
+  },
+  "llmCallAudit": [
+    {
+      "entity_type": "job_posting",
+      "task_type": "extract_skills",
+      "response_status": "success",
+      "call_count": 714,
+      "distinct_entity_count": 714
+    },
+    {
+      "entity_type": "job_posting",
+      "task_type": "map_occupations",
+      "response_status": "success",
+      "call_count": 713,
+      "distinct_entity_count": 713
+    },
+    {
+      "entity_type": "job_posting",
+      "task_type": "map_skills",
+      "response_status": "success",
+      "call_count": 713,
+      "distinct_entity_count": 713
+    },
+    {
+      "entity_type": "microcredential",
+      "task_type": "extract_skills",
+      "response_status": "success",
+      "call_count": 5414,
+      "distinct_entity_count": 5404
+    },
+    {
+      "entity_type": "microcredential",
+      "task_type": "map_skills",
+      "response_status": "success",
+      "call_count": 5413,
+      "distinct_entity_count": 5403
+    },
+    {
+      "entity_type": "profile",
+      "task_type": "extract_skills",
+      "response_status": "success",
+      "call_count": 40,
+      "distinct_entity_count": 20
+    },
+    {
+      "entity_type": "profile",
+      "task_type": "map_occupations",
+      "response_status": "success",
+      "call_count": 40,
+      "distinct_entity_count": 20
+    },
+    {
+      "entity_type": "profile",
+      "task_type": "map_skills",
+      "response_status": "success",
+      "call_count": 40,
+      "distinct_entity_count": 20
+    }
+  ],
+  "insights": [
+    "Strict Industry 5.0 filtering reduced the canonical job universe from 16,022 unique postings to 695 analyzable roles before ESCO mapping.",
+    "Thematically relevant Industry 5.0 jobs are materially broader than the strict paper subset: 1,666 jobs meet the score-and-dimension threshold, but the frozen date protocol and missing dates reduce the final strict set to 695.",
+    "The final canonical graph is structurally clean with zero orphan ESCO references across job, profile, and course mapping tables.",
+    "Occupation reach is narrower than job relevance: 695 strict Industry 5.0 jobs map to 264 ESCO occupations across all ranks and 156 primary occupations at rank 1.",
+    "Microcredential mapping is structurally complete but semantically weaker in technical domains; Data Science, Computer Science, Information Technology, and Math And Logic all map worse than business- and social-science-heavy categories.",
+    "Operationally, request volume exceeded successful final-db call volume because retries, shard resumes, and reruns amplified API traffic during full-corpus processing."
+  ]
+}
